@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "minicommerce_catalog"
+		},
+		{
+			"path": "minicommerce_order"
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}

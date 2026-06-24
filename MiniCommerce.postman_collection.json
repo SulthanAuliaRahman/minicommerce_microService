@@ -1,0 +1,265 @@
+{
+  "info": {
+    "_postman_id": "0f814852-c300-4794-baed-8f0e07f7caea",
+    "name": "SpringbootCertification",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46293282"
+  },
+  "item": [
+    {
+      "name": "NewProducts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"sku\": \"LAPTOP-ACER-NVIDIA-002\",\r\n    \"nama\": \"test\",\r\n    \"stock\": -5,\r\n    \"price\": 120,\r\n    \"deskripsi\": \"LOQ ACER GPU\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getProducts",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "detailProduk",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/products/40064eb7-2c94-4421-aad3-8417c432b412",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "products",
+            "40064eb7-2c94-4421-aad3-8417c432b412"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateStock",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"stock\": 150\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/products/40064eb7-2c94-4421-aad3-8417c432b412/stock",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "products",
+            "40064eb7-2c94-4421-aad3-8417c432b412",
+            "stock"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateStatus",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/products/467d009a-2724-41e5-939e-385d07ea1ed6/status",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "products",
+            "467d009a-2724-41e5-939e-385d07ea1ed6",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "newOrder",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"namaCustomer\": \"Sulthan\",\r\n    \"emailCustomer\": \"sulthan@gmail.com\",\r\n    \"productID\": \"40064eb7-2c94-4421-aad3-8417c432b412\",\r\n    \"jumlahDibeli\": 1,\r\n    \"price\":1000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/api/order",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "order"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAllOrder",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8082/api/order",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "order"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getDetailOrder",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8082/api/order/3ea13bdb-f6a2-4c41-9cf4-9913d4cebfc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "order",
+            "3ea13bdb-f6a2-4c41-9cf4-9913d4cebfc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "payOrder",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8082/api/order/716314e1-c6f6-4cbc-9254-a0ce4429b6e1/pay",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "order",
+            "716314e1-c6f6-4cbc-9254-a0ce4429b6e1",
+            "pay"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "cancelOrder",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8082/api/order/3ea13bdb-f6a2-4c41-9cf4-9913d4cebfc6/cancel",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "order",
+            "3ea13bdb-f6a2-4c41-9cf4-9913d4cebfc6",
+            "cancel"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
